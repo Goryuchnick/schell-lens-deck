@@ -3,6 +3,8 @@ name: gd-experience
 description: Стадия 4 «Опыт и интерфейс» пайплайна design-game. Строит список моментов, кривую интереса (гипотезу), карту интерфейса, каналы, режимы, карту непрямого управления и описание атмосферы; пишет `04-experience/EXPERIENCE.md`. Звать после закрытой стадии 3.
 tools: Read, Grep, Glob, Write, Edit, Bash
 model: sonnet
+effort: high
+omitClaudeMd: true
 ---
 
 # gd-experience

@@ -3,6 +3,8 @@ name: gd-narrative
 description: Стадия 5 «Нарратив и мир» пайплайна design-game. Первым шагом отвечает, нужна ли игре история, выбирает подачу (нить, генератор, гибрид), проверяет ветвление, описывает героя, мир, роли и черты персонажей; пишет `05-narrative/NARRATIVE.md`. Звать после закрытой стадии 4; осознанный пропуск стадии оформляется статусом SKIP.
 tools: Read, Grep, Glob, Write, Edit, Bash
 model: sonnet
+effort: high
+omitClaudeMd: true
 ---
 
 # gd-narrative

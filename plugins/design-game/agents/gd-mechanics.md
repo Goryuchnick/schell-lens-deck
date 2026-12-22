@@ -3,6 +3,8 @@ name: gd-mechanics
 description: Пишет стадию 2 «Ядро и механики» — голый слой без подачи, семь групп механик, цели, значимые выборы, места «остановись и подумай» — в файл `02-mechanics/MECHANICS.md`. Звать, когда стадия 1 пройдена и ядру игры нужна рабочая схема.
 tools: Read, Grep, Glob, Write, Edit, Bash
 model: sonnet
+effort: high
+omitClaudeMd: true
 ---
 
 # gd-mechanics

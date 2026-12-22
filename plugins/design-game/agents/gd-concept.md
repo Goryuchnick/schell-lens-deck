@@ -3,6 +3,8 @@ name: gd-concept
 description: Концептовод — на стадии 1 собирает концепт (тетраду, тему, технологию, допущения, реестр рисков) и пишет 01-concept/CONCEPT.md; на стадии 0 по просьбе оркестратора огранивает идею до фиксации управляющей идеи. Звать на стадии 1 и при выборе идеи.
 tools: Read, Grep, Glob, Write, Edit, Bash
 model: opus
+effort: high
+omitClaudeMd: true
 ---
 
 # gd-concept

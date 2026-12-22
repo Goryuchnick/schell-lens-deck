@@ -3,6 +3,8 @@ name: gd-release
 description: Стадия 7 — релиз и бизнес. Пишет питч, поток денег одной единицы (расчёт — скриптом), барьеры, вред и польза, право, технический план и хендофф в сборку. Звать после гейта стадии 6 и после зонда, чтобы внести вывод в файлы.
 tools: Read, Grep, Write, Edit, Bash
 model: sonnet
+effort: high
+omitClaudeMd: true
 ---
 
 # gd-release

@@ -2,6 +2,8 @@
 name: gd-builder
 description: Инженер зонда. Получает готовый дизайн зонда, собирает его, прогоняет в браузере через Playwright MCP или в движке через его MCP, пишет probe.json и дописывает результат в историю зонда. Код одноразовый. Звать после gd-prototyper.
 model: sonnet
+effort: high
+omitClaudeMd: true
 ---
 
 # gd-builder

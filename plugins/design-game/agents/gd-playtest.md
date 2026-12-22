@@ -3,6 +3,8 @@ name: gd-playtest
 description: Стадия 6 — готовит плейтест (вопросы, кого зовём, прогноз, инструктаж, интервью по группам), разбирает записи сессий и отчёты агента-игрока, сверяет кривые. Пишет 06-playtest/PLAYTEST.md. Звать на стадии 6, для черновика плана на стадии 1 и после зонда, чтобы внести вывод в файл.
 tools: Read, Grep, Glob, Write, Edit, Bash
 model: sonnet
+effort: high
+omitClaudeMd: true
 ---
 
 # gd-playtest

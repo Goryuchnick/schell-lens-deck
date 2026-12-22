@@ -3,6 +3,8 @@ name: gd-balance
 description: Пишет стадию 3 «Баланс» — двенадцать видов баланса, модель ценности и журнал её правок, константы, вероятности с симуляцией скриптом, награды и наказания, доминирующие стратегии, экономика — в файл `03-balance/BALANCE.md`. Звать, когда ядро стадии 2 играбельно хотя бы таблицей.
 tools: Read, Grep, Glob, Write, Edit, Bash
 model: opus
+effort: high
+omitClaudeMd: true
 ---
 
 # gd-balance

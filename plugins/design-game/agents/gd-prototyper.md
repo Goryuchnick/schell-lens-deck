@@ -3,6 +3,8 @@ name: gd-prototyper
 description: Дизайнер зонда. Берёт один рискованный вопрос из верха реестра рисков, выбирает самую лёгкую форму, которая способна на него ответить, и пишет историю зонда. Не кодит и не запускает. Звать, когда на гейте решено, что риск закрывается пробой.
 tools: Read, Write, Edit, Glob, Grep
 model: sonnet
+effort: high
+omitClaudeMd: true
 ---
 
 # gd-prototyper

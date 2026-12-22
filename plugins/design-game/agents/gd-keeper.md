@@ -3,6 +3,8 @@ name: gd-keeper
 description: Хранитель связности — после каждой стадии заново сверяет все стадии с управляющей идеей, постановкой проблемы и друг с другом, прогоняет таблицу восьми фильтров и пишет вердикт в logs/CONSISTENCY.md. Звать после закрытия каждой стадии, до карточки гейта.
 tools: Read, Grep, Glob, Write, Edit, Bash
 model: opus
+effort: high
+omitClaudeMd: true
 ---
 
 # gd-keeper
